@@ -5,6 +5,7 @@ description = "CSV data conditioning: schema validation, enrichment, and quarant
 requires-python = ">=3.11"
 dependencies = [
     "fastapi>=0.100.0",
+    "uvicorn>=0.23.0",
     "ldap3>=2.9.0",
     "pydantic>=2.0.0",
     "httpx>=0.24.0",
